@@ -14,6 +14,7 @@ public class PrimeNumbers{
           
            if(Number(i)){System.out.println(i);}
         }
+        System.out.println("This Extra Msg will placed now");
         
     }
 }
